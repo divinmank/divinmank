@@ -1,6 +1,6 @@
 ### Hi, I'm Divine
 
-I'm an aspriing software developer currently building my skills in Java backend development
+I'm an aspiring software developer currently building my skills in Java backend development
 
 ## Current Learning
   - Java Fundamentals
